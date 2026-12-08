@@ -1,26 +1,22 @@
-# Responsive Dashboard
+# Dashboard layout
 
-A static dashboard interface built with HTML and CSS. The page presents a profile area, a compact sidebar navigation, summary metric cards, and a sample products table. The displayed values and links are part of the page markup; the repository does not include application logic or a data service for them.
+A dashboard layout in plain HTML and CSS: a sidebar, four summary cards and a table.
 
-## Features
+## What it does
 
-- Sidebar navigation with dashboard, clients, projects, charts, posts, favorites, settings, and logout entries.
-- Sidebar expands on hover and includes a profile image.
-- Four summary cards for users, projects, posts, and revenue.
-- A sample table with product, price, and count columns.
-- Hover styling for navigation items, metric cards, and table rows.
+- A sidebar with a profile image and a name, then Dashboard, client, projects, charts, posts, favourite, settings and log out entries. It widens on hover.
+- Four summary cards: users, projects, posts and revenue.
+- A products table with product, price and count columns.
+- Hover states on the sidebar entries, the cards and the table rows.
 
-The navigation entries currently use placeholder `#` links. The JavaScript file is empty, so no JavaScript-driven behavior is implemented. Although the repository is named “Responsive-dashboard,” the checked-in stylesheet contains no responsive breakpoints; responsive behavior is not documented here as a confirmed feature.
+## Built with
 
-## Technologies
+HTML and CSS, with Font Awesome icons from a CDN. `js/script.js` is in the repo but empty, so nothing on the page is driven by JavaScript yet.
 
-- HTML (`index.htm`)
-- CSS (`css/style.css`)
-- Font Awesome 6.4.0 stylesheet loaded from the Cloudflare CDN
-- A bundled JPEG profile image (`image/e17bd728ee2ce03df8a452be0f705413.jpg`)
+## How to run it
 
-No package manifest or build configuration is present.
+Open `index.htm` in a browser.
 
-## Run locally
+## Note
 
-This is a static page and has no confirmed build or installation steps. Open `index.htm` directly in a web browser. The Font Awesome icons are served from an external CDN, so they require network access to load.
+This is a layout exercise. The numbers in the cards and the rows in the table are placeholders, the sidebar links go nowhere, and a few labels in the HTML are misspelled ("cliend", "Progects", "sittings"). There are no media queries yet, so it is a fixed-width layout despite the repo name.
